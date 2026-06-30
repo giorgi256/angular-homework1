@@ -1,0 +1,28 @@
+.footer{
+    margin: 50px 30px;
+    background-color: #ffeaeb;
+    border: 1px solid black;
+    border-radius: 20px;
+    .first{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px;
+        .svg{
+            display: flex;
+            gap: 10px;
+        }
+        .nav-bar{
+            ul{
+                display: grid;
+                gap: 5px;
+            }
+        }
+    }
+    .second{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px;
+    }
+}
